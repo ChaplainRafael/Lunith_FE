@@ -1,0 +1,106 @@
+.invoice-container {
+    width: 100%;
+    height: max-content;
+    color: white;
+    font-family: "JetBrains Mono", monospace;
+    background: #111;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #606060;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.top h2 {
+    font-size: 3rem;
+    background: #111;
+    border: none;
+    color: #fff;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.btns button {
+    background: #000;
+    border: 2px solid #fff;
+    border-radius: 0;
+    color: #fff;
+    padding: 4px 12px;
+    margin-left: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btns button:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* TABLE WRAPPER */
+.table-grid {
+    border: 2px solid #606060;
+    max-height: 600px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 4px;
+    overflow-y: scroll;
+}
+::-webkit-scrollbar {
+  width: 12px;         /* vertical scrollbar width */
+  height: 12px;        /* horizontal scrollbar height */
+}
+::-webkit-scrollbar-track {
+  background: #141414; /* color behind the scrollbar */
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #c7c7c764;
+  border-radius: 6px;
+  border: 3px solid #1a1a1a; /* space around thumb */
+}
+/* HEADER */
+.table-header {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* ROWS */
+.row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    place-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #797979;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.row:last-child {
+    border-bottom: none;
+}
+
+/* STATUS COLORS */
+.status.paid {
+    color: #00ffcc;
+    font-weight: bold;
+}
+.status.pending {
+    color: #ffcc00;
+    font-weight: bold;
+}
+.status.canceled {
+    color: #ff4444;
+    font-weight: bold;
+}

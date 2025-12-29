@@ -1,0 +1,190 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.projects-page {
+  display: flex;
+  flex-direction: row;
+  padding: 2rem 6rem ;
+  width: 100%;
+  box-sizing: border-box;
+  height: 100vh;
+  border: 1px solid white;
+  border-top: 2px solid red;
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* LIST */
+.projects-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 1rem;
+  border-right: 3px solid #3A3A3A;
+}
+.projects-list button{
+  border-radius: 0;
+  border: 2px solid #3A3A3A;
+  border-left: none;
+  border-right: none;
+  background: transparent;
+  color: #ddd;
+  font-size: 1.5rem;
+}
+.projects-list button:hover{
+  background: #ddd;
+  color: #000;
+}
+
+h2{
+  border-bottom: 3px solid #3A3A3A;
+  padding-right: 1rem;
+  text-align: center;
+  background: #fff;
+  color: #000;
+  font-size: 3rem;
+}
+.project-item {
+  padding: 1rem;
+  cursor: pointer;
+  color: #ddd;
+  transition: background 0.2s ease;
+  border-bottom: 3px solid #3A3A3A;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: clamp(1rem, 2vw + 1vh, 3rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; 
+}
+.project-item:hover {
+  background: #232323;
+  border-bottom: #232323;
+}
+.projects-ul{
+  list-style: none;
+  margin-top: 4rem;
+}
+.active-project{
+  margin-top: 5rem;
+  align-self: flex-start;
+  height: auto;        /* For safety */
+  display: inline-block;
+  font-size: clamp(1rem, 2vw + 1vh, 2.5rem);
+  white-space: nowrap;
+  padding: 0.5rem;
+  text-overflow: ellipsis; 
+  text-align: center;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+}
+.btn-go {
+  background: #917E5F;
+  border: none;
+  color: #000;
+  padding: 0.4rem 0.8rem;
+  font-weight: bold;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-go:hover {
+  background: #d5b580;
+}
+
+/* project details */
+.project-details{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 3rem;
+    gap: 4rem;
+    padding: 1.2rem;
+}
+.steps{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.steps .step{
+    border: 1px solid white;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+.step img{
+      margin-bottom: auto;
+
+    width: 50px;
+    height: 50px;
+}
+.step h3{
+    background: #656565;
+    text-align: center;
+    width: 100%;
+}
+.step .step-tag{
+    background: #222222;
+    border: 2px solid #7B7B7B;
+    width: 100%;
+    text-align: center;
+}
+
+.project-info h2{
+    text-align: left;
+    background: transparent;
+    color: #fff;
+    border-left: 3px solid #3A3A3A;
+    padding-left: 1rem;
+}
+.project-info p{
+    border-left: 3px solid #3A3A3A;
+    padding-left: 1rem;
+    padding-top: 1rem;
+
+}
+
+
+.modal h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 0;
+}
+.project-form{
+  width: 100%;
+}
+.project-form input {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: black;
+  color: white;
+  border: 2px solid #444;
+}
+
+.modal button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 3rem;
+  background: black;
+  color: white;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background: white;
+  color: black;
+}

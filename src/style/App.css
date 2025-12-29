@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+/* 2. Apply globally */
+* {
+  font-family: 'JetBrains Mono', monospace;
+}
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 2rem 0; /* no left/right padding */
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.header img {
+  margin-top: 1rem;
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.actions button,
+.actions a {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: 2px solid #0ff; /* terminal accent */
+  background-color: transparent;
+  color: #0ff;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.actions button:hover,
+.actions a:hover {
+  background-color: #0ff;
+  color: #000;
+}

@@ -1,0 +1,53 @@
+.project-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #eee;
+  background-color: #111;
+  border-radius: 8px;
+}
+
+.project-container h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-container p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.project-container button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: 2px solid #0ff; /* terminal accent color */
+  background-color: transparent;
+  color: #0ff;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.project-container button:hover {
+  background-color: #0ff;
+  color: #000;
+}
+
+.steps {
+  margin-top: 2rem;
+}
+
+.step-item {
+  margin-bottom: 1rem;
+}
+
+.step-item a {
+  color: #0ff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.step-item a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,88 @@
+
+
+
+.feature-title{
+    margin-top: 2rem;
+    color: #F1CF96;
+    text-shadow: #f1d09681 1px 1px 6px ;
+    font-size: 3rem;
+    font-weight: 600;
+}
+.feature-desc{
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
+    text-align: start;
+    font-size: 1.40rem;
+}
+.question{
+    letter-spacing: 0.25rem;
+    font-weight: 600;
+    color: red;
+    text-shadow: rgba(233, 38, 38, 0.514) 1px 1px 3px;
+}
+.feature-effect{
+    font-size: 2rem;
+    color: #00CDB5;
+    text-shadow: #00CDB5 1px 1px 2px ;
+}
+.acclaim{
+    font-size: 2rem;
+    letter-spacing: 0.25rem;
+    font-weight: 600;
+    color: rgb(13, 255, 0);
+    text-shadow: rgba(38, 233, 110, 0.514) 1px 1px 3px; 
+}
+.third-feature .feature-desc .acclaim{
+    margin-top: 2rem;
+    text-align: start;
+}
+.typing-cursor {
+  display: inline-block;
+  margin-right: 0.25rem;
+  animation: blink 1s steps(2, start) infinite;
+  color: #39ff14; /* neon green for retro-tech vibe */
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.third-feature-btns{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    justify-content: space-evenly;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+.third-f-btn{
+    border: white;
+    background-color: black;
+    color: white;
+    font-size: 3rem;
+    padding: 1rem;
+    width: 100%;
+    border: 2px solid white;
+}
+.third-f-btn:hover{
+    background-color: white;
+    color: black;
+}
+.third-f-btn:first-child{
+    color: #F1CF96;
+}
+.third-f-btn:last-child{
+    color: #9d3b3b;
+}
+.third-f-btn:first-child:hover{
+    background-color: #F1CF96;
+    color: #000;
+}
+.third-f-btn:last-child:hover{
+    background-color: #9d3b3b;
+    color: #000;
+}

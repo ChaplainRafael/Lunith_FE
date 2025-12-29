@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+/* 2. Apply globally */
+* {
+  font-family: 'JetBrains Mono', monospace;
+}
+.main-home {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  height: 100vh;
+  border: 1px solid white;
+  border-top: 2px solid red;
+}
+
+/* LEFT SIDE — ACTIONS */
+.actions {
+  flex: 1;
+  background: #111;
+  padding: 1.5rem;
+}
+
+.actions h1 {
+  margin-bottom: 1.5rem;
+  font-size: 3.8rem;
+  letter-spacing: 1px;
+}
+
+.cta-task {
+    position: relative;
+  background: #090909;
+  border: 3px solid #917E5F;
+  margin-bottom: 1rem;
+  height: 125px;
+  transition: 0.2s ease;
+  overflow-x: hidden;
+}
+.cta-task h3{
+    margin: 1rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.cta-task h4{
+    margin: 1rem;
+    font-size: 1.5rem;
+    color: #D5B580;
+}
+/* Arrow button */
+.cta-task::after {
+  content: "→"; /* right arrow */
+  position: absolute;
+  background: white;
+  right: 0rem;
+  width: 100px;
+  height: 100%;
+  top: 50%;
+  transform: translateY(-50%) translateX(10px);
+  font-size: 5rem;
+  color: #000000;
+  opacity: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* On hover, slide arrow in */
+.cta-task:hover::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+.cta-client{
+    display: flex;
+    height: 125px;
+    background: #090909;
+    align-items: center;
+    border: 3px solid #ffffff;
+    width: 100%;
+}
+.cta-client .client-tag{
+    display: flex;
+    width: 50%;
+    background: #DADADA;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+
+}
+.cta-client h3{
+    font-size: 2rem;
+    color: #DD0000;
+    text-align: center;
+}
+.cta-client .client-name{
+    display: flex;
+    background: #000000;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    cursor: pointer;
+    height: 100%;
+}
+.cta-client .client-name:hover{
+  background: #181818;
+}
+.cta-client .client-name h3{
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+/* RIGHT SIDE — STATS */
+.stats {
+  flex: 1;
+  background: #111;
+  padding: 1.5rem;
+  border: 1px solid #ffffff;
+}
+
+.stats h2 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  text-decoration: underline 3px solid red;
+}
+
+.stat {
+  background: #1a1a1a;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+
+.stats h3 {
+  margin-top: 1.5rem;
+  font-size: 1.8rem;
+  opacity: 0.9;
+}

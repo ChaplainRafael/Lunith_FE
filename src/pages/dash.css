@@ -1,0 +1,46 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.dashboard-wrapper {
+    width: 100vw;   /* full viewport width */
+    height: 100vh;  /* full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering of inner content */
+    align-items: center;     /* horizontal centering of inner content */
+    padding: 1rem; /* optional internal spacing */
+    box-sizing: border-box; /* include padding in size */
+}
+.top-btns {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;  /* span full wrapper width */
+}
+.top-btns button{
+    background: #000;
+    color: #fff;
+    border-radius: 0;
+    border: 2px solid white;
+    border-bottom: 0;
+    font-size: 1.2rem;
+}
+.top-btns button:hover{
+    background: #fff;
+    color: #000;
+}
+.top-btns button.active{
+    background: #fff;
+    color: red;
+}
+.main {
+    flex: 1; /* take remaining space */
+    min-height: 0; /* allow shrinking */
+    overflow: hidden; /* prevent overflow */
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}

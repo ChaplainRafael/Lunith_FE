@@ -1,0 +1,124 @@
+/* Container */
+.finances-container {
+  width: 100%;
+  margin: 0 auto;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid white;
+  box-sizing: border-box;
+}
+
+/* Main overview section */
+.finances-main {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 4rem;
+  padding-bottom: 0;
+}
+
+/* Overview card */
+.overview-info {
+  flex: 1;
+  padding: 20px;
+}
+
+.overview-info h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  border-bottom: 7px solid #00E5FF;
+}
+
+.overview-info h3 {
+  margin: 8px 0 4px;
+  font-size: 2.5rem;
+  color: #00E5FF;
+  margin-left: 1rem;
+}
+
+.overview-info h4 {
+  margin-bottom: 12px;
+  font-weight: 600;
+  font-size: 2.25rem;
+  margin-left: 1rem;
+}
+
+/* Saving highlight */
+.saving {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 15px;
+}
+.saving h2{
+  background: #1111;
+  color: #00E5FF;
+  border-top: 2px solid #4C4C4C;
+}
+.saving h4{
+  margin-top: 1rem;
+  font-size: 2.25rem;
+  text-align: center;
+}
+
+/* Graph placeholder */
+.graph {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid red;
+}
+
+/* Notices */
+.notices {
+  padding: 15px;
+  text-align: start;
+  width: 100%;
+
+}
+.notices h2{
+  background: #fff;
+  color: #000;
+  font-size: 2rem;
+  border: none;
+}
+/* Buttons bar */
+.buttons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid #888888;
+}
+.buttons .active{
+  border: 2px solid #00c4de;
+  color: #00c4de;
+  font-weight: 600;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 12px;
+  color: #fff;
+  background: black;
+  border: 2px solid #888888;
+  border-top: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 1.5rem;
+}
+.buttons button:first-child{
+  margin-left: 4rem;
+}
+.buttons button:last-child{
+  margin-right: 4rem;
+}
+.buttons button:hover{
+  color: black;
+  background: #fff;
+}
+

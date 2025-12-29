@@ -1,0 +1,145 @@
+.expenses-container{
+  display: flex;
+  flex-direction: column;
+  margin: 0 4rem;
+  height: 100%;
+  width: 80%;
+}
+.expenses-container .balance{
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  padding-bottom: 0;
+}
+.expenses-container .balance h4{
+  font-size: 2rem;
+}
+.expenses-main{
+  display: flex;
+  flex-direction: row;
+  border-top: 2px solid #585858;
+  border-bottom: 2px solid #585858;
+  height: 70%;
+  width: 100%;
+}
+.side-bar{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 250px;
+  border-right: 2px solid #585858;
+  position: relative;
+}
+.side-bar button{
+  background: transparent;
+  border-radius: 0;
+  font-size: 1.5rem;
+}
+
+.side-bar button:hover{
+  background: #fff;
+  color: #000;
+}
+.e-actions{
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 0;
+}
+.e-actions button{
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 2px solid #585858;
+  font-size: 1.5rem;
+}
+.e-actions button:hover{
+  background: #fff;
+  color: #000;
+}
+.category{
+  display: flex;
+  flex-direction: column;
+  margin: 1rem;
+  width: 100%;
+}
+.category button{
+  border-radius: 0;
+  background: transparent;
+  border: 2px solid #585858;
+}
+
+.table-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 5px solid #fff;
+  margin-bottom: 1rem;
+}
+.table-header button{
+  border-radius: 0;
+  background: transparent;
+  border: 2px solid #585858;
+  font-size: 1.3rem;
+}
+.table-header button:hover{
+  background: #fff;
+  color: #000;
+}
+.table-balance{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.table-balance h4{
+  font-size: 1.5rem;
+}
+.table {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 2fr 0.8fr; 
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 2px solid #444;
+  color: white;
+  gap: 1rem;
+}
+
+.row div,
+.row button {
+  justify-self: center;
+  text-align: center;
+}
+
+.row button {
+  background: black;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: 2px solid white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.row button:hover {
+  background: white;
+  color: black;
+}
+
+/* STATUS COLORS (clean solution) */
+.status.paid {
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+.status.pending {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
