@@ -1,5 +1,7 @@
 import React from "react";
 import "../Finances.css"
+import MyChart from "../../components/changelings/myChart";
+
 
 const Overview = ()=>{
     return(
@@ -17,7 +19,7 @@ const Overview = ()=>{
                     </div>
                 </div>
                 <div className="graph">
-                    graph will be made with a library here
+                    <MyChart/>
                 </div>
             </div>
             <div className="notices">
